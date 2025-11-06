@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Dinámico Multinivel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Menú Dinámico Multinivel</h1>
+
+  <nav id="menu-container"></nav>
+
+  <form id="menuForm">
+    <h3>Agregar nueva opción</h3>
+    <label>Nombre del ítem:</label>
+    <input type="text" id="nombre" placeholder="Ej: Blog" required>
+
+    <label>Enlace:</label>
+    <input type="text" id="enlace" placeholder="Ej: /blog" required>
+
+    <label>Submenú de:</label>
+    <select id="padre">
+      <option value="">(Ninguno, nivel principal)</option>
+    </select>
+
+    <button type="submit">Agregar al menú</button>
+  </form>
+
+  <script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "#inicio"
+    },
+    {
+      "id": 2,
+      "nombre": "Sobre Nosotros",
+      "enlace": "#sobre-nosotros"
+    },
+    {
+      "id": 3,
+      "nombre": "Servicios",
+      "enlace": "#servicios",
+      "submenus": [
+        { "id": 31, "nombre": "Desarrollo Web", "enlace": "#desarrollo-web" },
+        { "id": 32, "nombre": "Diseño Gráfico", "enlace": "#diseno-grafico" },
+        { "id": 33, "nombre": "Marketing Digital", "enlace": "#marketing" }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Contacto",
+      "enlace": "#contacto"
+    }
+  ]
+}
